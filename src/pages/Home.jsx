@@ -114,7 +114,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-dark text-white text-center py-3">
         <p className="mb-0">
-          © {new Date().getFullYear()} Savr. All Rights Reserved.
+          © {new Date().getFullYear()} Savr--By Kushwanthnethi. All Rights Reserved.
         </p>
       </footer>
     </div>
